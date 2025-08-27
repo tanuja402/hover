@@ -1,0 +1,63 @@
+.container{
+    border: 2px solid rgb(14, 13, 13);
+    height:600px;
+}
+.main-1{
+    border:2px solid rgb(252, 254, 252);
+    height:300px;
+    display: flex;
+
+}
+.main-2{
+    border:2px solid rgb(247, 239, 242);
+    height:300px;
+     display: flex;
+
+}
+.child{
+    position: relative;
+    border: 2px solid rgb(247, 244, 244);
+    background-color: rgb(238, 243, 243);
+    width:300px;
+    padding: 10px;
+}
+
+.child:hover{
+    background-color: rgb(197, 238, 146);
+}
+
+.child img{
+width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* transition: opacity 0.4s ease;  */
+}
+.child p{
+    color:red;
+    opacity: 0;
+    color: brown;
+    font-size: 30px;
+    font-weight: bolder;
+    text-align: center;
+    margin-left: 100px;
+    position: absolute;
+    top:40%;
+}
+.child:hover img{
+    opacity: 0;
+
+}
+.child:hover p{
+    opacity: 1;
+}
+.child-2 img{
+    width:60%;
+    margin-left: 30px;
+}
+.child-3 img{
+    width: 55%;
+    margin-left: 40px;
+}
+.child-4 img{
+    width:100%;
+}
